@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>홈 페이지</title>
+    <style>
+        /* 1. 전체 배경색과 기본 폰트 */
+        body {
+            background-color: #F7F8F0;
+            color: #355872;
+            line-height: 1.7;
+            margin: 0;
+
+        }
+        /* 2. 상단 헤더 꾸미기 */
+        header{
+            background-color: #FFDBFD;
+            color: white;
+            text-align: center;
+            padding: 50px 0;
+        }
+        /* 3. 메뉴바(Nav) 꾸미기 */
+        nav{
+            text-align: center;
+            padding: 15px;
+            background-color: white;           
+        }
+         nav a {
+                margin: 0 15px;
+                text-decoration: none;
+                font-weight: bold;
+                color: #3F72AF
+            }
+            /* 4. 이미지 (사진) 예쁘게 만들기 */
+            img {
+                display: block;
+                margin: 30px auto;
+                width: 250px;
+                border-radius: 50%;
+                border: 10px solid white;
+                box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            }
+            header, footer {
+                padding: 50px 0;
+            }
+
+            main {
+                width: 80;
+                max-width: 800px;
+                margin: 40px auto;
+                padding: 30px;
+                background-color: white;
+                border: 1px solid #ddd;
+            }
+            .my-button{
+                display: inline-block;
+                padding: 15px 30px;
+                background-color: #63a9ff;
+                color: white;
+                text-decoration: none;
+                border-radius: 20px;
+                margin-top: 20px;
+                transition: 0.3s;
+
+            }
+            .my-button:hover{
+                background-color: #112d4e;
+                transform: translateY(-3px);
+            }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>"도전하는것은 가장중요하다" 계영성입니다</h1>
+    </header>
+
+    <nav>
+        <a href="https://gjja-h.goegh.kr/gjja-h/ad/fm/foodmenu/selectFoodMenuView.do?mi=9416" target="_blank">급식표</a>
+        | <a href="https://gjja-h.goegh.kr/gjja-h/main.do" target="_blank">광주중앙고등학교 홈페이지</a>
+    </nav>
+
+    <main>
+        <img src="images/me.webp" alt="내 별명 사진">
+        <p>
+        <ul>
+        <li>취미: 웹툰보기,소설보기</li>
+        <li>장래희망: 부사관</li>
+        <li>좋아하는음식: 치킨마요덮밥,카레</li>
+        </ul>
+        </p>
+        <a href="#" class="my-button">나에 대해 더 알아보기</a>
+    </main>
+
+    <footer>
+        문의 : 1221qsa@goedu.kr,&copy; all right resevered by 2026 계영성
+    </footer>
+</body>
+</html>
